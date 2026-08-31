@@ -24,19 +24,20 @@ Each snippet is meant to be *standalone and lightweight*, with inline comments e
 wms-snippets/
 ├── circulation/
 │   ├── calculateExpiry.java
-│   ├── calculate-expiry.py
-│   └── README.md
+│   └── calculate-expiry.py
 ├── discovery/
+│   ├── README.md          ← widget documentation
 │   ├── wvb-01-standard.html
 │   ├── wvb-02-custom-dblist.html
-│   └── README.md
+│   ├── wvb-03-custom-dblist-icons.html
+│   └── wvb-db-list-edit-20260831.html
 └── README.md
 ```
 
 ### Current Contents
 
 - **circulation/** - Patron data preparation, expiration date formatting, and small automation tasks
-- **discovery/** - Custom OCLC WorldShare Discovery search widgets with enhanced functionality
+- **discovery/** - Custom OCLC WorldShare Discovery search widgets with enhanced functionality. This folder has its own [README](discovery/README.md).
 
 Additional folders (e.g., for API and metadata snippets) may be added in the future.
 
@@ -46,7 +47,7 @@ Additional folders (e.g., for API and metadata snippets) may be added in the fut
 
 **Files:**
 - `circulation/calculate-expiry.py`  
-- `circulation/CalculateExpiry.java`  
+- `circulation/calculateExpiry.java`  
 
 **Description:**  
 Calculates a patron expiration date equal to **December 31 of the current year + 5 years**, formatted as  
@@ -61,16 +62,11 @@ Example output:
 
 ## 🔍 Discovery Search Widgets
 
-**Location:** `discovery/`
+**Location:** [`discovery/`](discovery/) — documented separately in **[discovery/README.md](discovery/README.md)**
 
-Custom HTML/JavaScript widgets for OCLC WorldShare Discovery integration. All widgets are based on OCLC's Search Box Generator output with modifications including:
+Custom HTML/JavaScript widgets for OCLC WorldShare Discovery integration, built from OCLC's Search Box Generator output.
 
-- **Class structure** for multiple widgets per webpage
-- **Forced OCLC authentication** (optional) for SSO support
-- **Custom database lists** including remote databases
-- **Preserved library branding** and styling
-
-See `discovery/README.md` for complete documentation, file naming conventions, and usage instructions.
+The Discovery README is the authoritative reference for that folder and covers the standard and optional modifications, the file naming convention, usage instructions, the current widget inventory, and how ACA member libraries can request a custom widget.
 
 ---
 

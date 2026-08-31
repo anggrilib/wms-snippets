@@ -69,10 +69,10 @@ Depending on library requirements, widgets may also include:
 - **wvb-01-standard.html**  
   Base widget with class structure and forced OCLC authentication for SSO support
 
-- **wvb-02-custom-dblist.html** (also saved as `.txt`)  
+- **wvb-02-custom-dblist.html**  
   Copy of wvb-01 with remote DBs added to database list; 5 search tabs without icons
 
-- **wvb-03-custom-dblist-icons.html** (also saved as `.txt`)  
+- **wvb-03-custom-dblist-icons.html**  
   Same as wvb-02 with Font Awesome icons added to the search tabs
 
 - **wvb-db-list-edit-20260831.html**  
