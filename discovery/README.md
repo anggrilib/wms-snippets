@@ -66,11 +66,17 @@ Depending on library requirements, widgets may also include:
 
 ### WVB (Bethany College)
 
-- **wvb-01-custom-dblist.html**  
-  Base widget with class structure and forced OCLC authentication for SSO support and remote DBs added to database list
+- **wvb-01-standard.html**  
+  Base widget with class structure and forced OCLC authentication for SSO support
 
-- **wvb-02-custom-dblist.html**  
-  Copy of wvb-01* with favicon enhancements
+- **wvb-02-custom-dblist.html** (also saved as `.txt`)  
+  Copy of wvb-01 with remote DBs added to database list; 5 search tabs without icons
+
+- **wvb-03-custom-dblist-icons.html** (also saved as `.txt`)  
+  Same as wvb-02 with Font Awesome icons added to the search tabs
+
+- **wvb-db-list-edit-20260831.html**  
+  Backup of the live `/main` LibGuide widget, copied 8/31/2026 after a databaseList edit. Restore point in case the live LibGuides widget is broken by later edits. **Note:** this file carries the current live database list, which differs from the list in wvb-02/wvb-03 (those predate the 8/31/2026 edit).
 
 ---
 
