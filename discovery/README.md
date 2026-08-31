@@ -37,7 +37,7 @@ Depending on library requirements, widgets may also include:
 
 ### Variant Types
 
-- `standard` - Base widget with class structure (may include forced auth )
+- `standard` - Base widget with class structure (may include forced auth)
 - `custom-dblist` - Modified database list
 - `no-auth` - No forced authentication
 - `icons` - Search tab displays favicons
@@ -46,8 +46,8 @@ Depending on library requirements, widgets may also include:
 ### Examples
 
 - `abc-01-standard.html` - ABC base widget with forced authentication
-- `wvb-02-custom-dblist-icons.html` - WVB widget with custom database list and icons
-- `abc-01-no-auth.html` - ABC widget without forced authentication
+- `abc-02-custom-dblist-icons.html` - ABC widget with custom database list and icons
+- `abc-03-no-auth.html` - ABC widget without forced authentication
 
 ---
 
@@ -75,8 +75,29 @@ Depending on library requirements, widgets may also include:
 - **wvb-03-custom-dblist-icons.html**  
   Same as wvb-02 with Font Awesome icons added to the search tabs
 
-- **wvb-db-list-edit-20260831.html**  
-  Backup of the live `/main` LibGuide widget, copied 8/31/2026 after a databaseList edit. Restore point in case the live LibGuides widget is broken by later edits. **Note:** this file carries the current live database list, which differs from the list in wvb-02/wvb-03 (those predate the 8/31/2026 edit).
+---
+
+## 💾 Live Widget Backups
+
+Dated snapshots of a widget exactly as it runs on a library's live site. These are
+**restore points, not templates** — their purpose is to put a working search box back if a
+later edit breaks the live one.
+
+Backups are named `[library-symbol]-[description]-[YYYYMMDD].html`, the one exception to
+the naming convention above.
+
+### WVB (Bethany College)
+
+- **[wvb-db-list-edit-20260831.html](wvb-db-list-edit-20260831.html)**  
+  The live `/main` LibGuide search widget, copied 8/31/2026 immediately after a
+  database-list edit.
+
+  **If the live search box breaks:** open the file above, use the **Raw** or copy button to
+  get the complete HTML, and paste it into the LibGuides HTML widget in place of the broken
+  code.
+
+  **Restore from this file, not from wvb-02 or wvb-03.** This backup holds the *current
+  live* database list; wvb-02 and wvb-03 predate the 8/31/2026 edit and carry an older list.
 
 ---
 

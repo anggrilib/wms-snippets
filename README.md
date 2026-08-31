@@ -30,7 +30,7 @@ wms-snippets/
 │   ├── wvb-01-standard.html
 │   ├── wvb-02-custom-dblist.html
 │   ├── wvb-03-custom-dblist-icons.html
-│   └── wvb-db-list-edit-20260831.html
+│   └── wvb-db-list-edit-20260831.html   ← live-site backup
 └── README.md
 ```
 
@@ -70,14 +70,20 @@ The Discovery README is the authoritative reference for that folder and covers t
 
 ---
 
-## 🧩 Contributing
+## 🧩 Maintenance
 
-1. Add new snippets in the most relevant subfolder (or create a new one if needed).  
-2. Include a **brief docstring or header comment** describing the snippet's purpose and usage.  
-3. Use clear filenames (e.g., `calculateExpiry.java`, `wvb-01-standard.html`).  
-4. Submit a **pull request** for review before merging to main.
+This repository has a single maintainer on the ACA IT team, so updates are committed
+directly to `main` — there is no pull request or review step to wait on.
 
-Contributions from ACA member libraries and staff are welcome!
+Conventions followed here:
+
+1. Snippets live in the most relevant subfolder (or a new one if none fits).  
+2. Each snippet carries a **brief header comment** describing its purpose and usage.  
+3. Filenames are descriptive and predictable (e.g., `calculateExpiry.java`, `wvb-01-standard.html`).
+
+**Questions, corrections, or requests?** ACA member libraries and staff are welcome to
+[open an issue](../../issues) or contact ACA IT directly — no GitHub account required for
+the latter.
 
 ---
 
